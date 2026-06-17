@@ -1,65 +1,44 @@
-import Image from "next/image";
+"use client"
+
+import Link from "next/link"
+import { buttonVariants } from "@/components/ui/button"
+import { Badge } from "@/components/ui/badge"
+import { Separator } from "@/components/ui/separator"
+import { HeroScroll } from "@/components/home/hero-scroll"
+import { GlobalScrollThread } from "@/components/home/scroll-thread"
+import { ScrollTextReveal } from "@/components/home/scroll-text-reveal"
+import { CollectionsCircle } from "@/components/home/collections-circle"
+import { MissionComplex } from "@/components/home/mission-complex"
+import { ImpactSection } from "@/components/home/impact"
+import { WallOfLove } from "@/components/home/wall-of-love"
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div className="relative w-full">
+      {/* The Unified Global Background Thread */}
+      <GlobalScrollThread 
+        // A smooth, meandering organic path with slight kinks to look like a real thread
+        // curving back and forth down the 1000-unit vertical box.
+        path="M 50 0 C 45 20, 65 35, 55 50 C 45 65, 30 75, 40 100 C 50 125, 40 140, 30 160 C 20 180, 25 190, 22 210 C 19 230, 35 240, 42 260 C 49 280, 55 290, 65 310 C 75 330, 80 340, 78 360 C 76 380, 65 390, 70 410 C 75 430, 85 440, 80 460 C 75 480, 65 490, 60 510 C 55 530, 45 540, 40 560 C 35 580, 25 590, 30 610 C 35 630, 20 640, 22 660 C 24 680, 20 690, 28 710 C 36 730, 40 740, 50 760 C 60 780, 75 790, 80 810 C 85 830, 80 840, 75 860 C 70 880, 85 890, 82 910 C 79 930, 70 940, 65 960 C 60 980, 55 990, 50 1000"
+      />
+
+      {/* Hero Section */}
+      <HeroScroll />
+
+      {/* Weaver's Story Text Reveal */}
+      <ScrollTextReveal text="Every thread carries a heartbeat. Before it becomes fabric, it is a story woven by hands that have held the craft for generations. This is the journey of the weave." />
+
+      {/* Mission Section - Complex Animation Layout */}
+      <MissionComplex />
+
+      {/* Collections Section - Circular Explosion Layout */}
+      <CollectionsCircle />
+
+      {/* Impact Section */}
+      <ImpactSection />
+
+      {/* Wall of Love Section */}
+      <WallOfLove />
     </div>
-  );
+  )
 }
